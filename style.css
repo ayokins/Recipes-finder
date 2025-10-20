@@ -1057,9 +1057,13 @@ img {
 /* Media Queries */
 
 @media screen and (max-width: 1440px){
+    .home_pg{
+        height: 130vh;
+    }
+
     #about{
         height: auto;
-        margin-top: .2rem;
+        margin-top: 14rem;
     }
 
     #contacts{
@@ -1068,10 +1072,35 @@ img {
     }
 }
 
+@media screen and (max-width: 1280px){
+     #about{
+        height: auto;
+        margin-top: 8rem;
+    }
+
+     .categories_container{
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+    }
+
+    .category_card img{
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+        object-fit: contain;
+    }
+}
 
 @media screen and (max-width: 1024px){
 
     /* HEADER STYLING */
+
     .nav_bar .nav_menu, 
     .sign_in{
         display: none;
@@ -1116,7 +1145,7 @@ img {
     /* SECTION STYLING */
 
     .home_pg{
-        height: 100vh;
+        height: 130vh;
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
@@ -1160,7 +1189,7 @@ img {
     #about{
         height: auto;
         padding: 4rem 0;
-        margin-top: 4.3rem;
+        margin-top: 8rem;
     }
 
     .About_us{
@@ -1301,11 +1330,10 @@ img {
     }
 }
 
-
 @media screen and (max-width: 768px){
 
     .home_pg{
-        height: 100vh;
+        height: 130vh;
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
@@ -1465,7 +1493,6 @@ img {
     #about{
         height: auto;
         padding: 4rem 0;
-        margin-top: 2rem;
     }
 
     .About_us{
@@ -1684,11 +1711,10 @@ img {
     }
 }
 
-
 @media screen and (max-width: 480px){
 
     .home_pg{
-        height: 100vh;
+        height: 130vh;
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
@@ -1723,12 +1749,38 @@ img {
         flex-wrap: wrap;
     }
 
+    #about{
+        margin-top: 10rem;
+    }
+
     .About_us img{
         width: 150px;
         height: auto;
         border-radius: 50%;
     }
 
+    
+/* category */
+   .categories_container {
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+  }
+
+  .category_card{
+    width: 100%;
+  }
+
+   #recipes-info-content img{
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* reviews*/
     #testimonials{
         height: auto;
         padding: 4rem 0;
@@ -1809,15 +1861,14 @@ img {
 
 }
 
-
 @media screen and (max-width: 425px){
     /* HEADER STYLING */
     .nav_bar{
-        padding: 1rem 2rem;
+        padding: 1rem 1rem;
     }
 
-    .logo a{
-        font-size: 1.5rem;
+    .nav_logo img{
+        font-size: small;
     }
 
     .cart_icon{
@@ -1825,10 +1876,10 @@ img {
         padding: .3rem;
     }
 
-    span.cart_value{
+    .cart_icon .cart_value{
         position: relative;
-        top: -10px;
-        right: -10px;
+        top: -40px;
+        right: -20px;
         background: var(--primary-color);
         color: var(--pure-white);
         font-size: .85rem;
@@ -1838,7 +1889,7 @@ img {
 
     .actions .Bar_three{
         display: block;
-        padding-right: 1rem;
+        padding-left: 1rem;
     }
 
      #order_btn{
@@ -1865,6 +1916,7 @@ img {
         box-shadow: var(--hint-yellow) 3px 3px 3px,
         var(--hint-yellow) 3px 3px 3px inset;
         transition: all .3s ease-in-out;
+        gap: 2.8rem;
     }
 
     .mobile_menu_active{
@@ -1873,7 +1925,7 @@ img {
     }
 
     .mobile_menu .mob_links{
-        font-size: small;
+        font-size: medium;
     }
 
     .mobile_sign_in{
@@ -1940,7 +1992,7 @@ img {
 
     /* SECTION STYLING */
     .home_pg{
-        height: 110vh;
+        height: 130vh;
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
@@ -1956,13 +2008,14 @@ img {
     .hero_section h1{
         font-size: 7vw;
         max-width: 100%;
+        margin-bottom: 1.2rem;
     }
 
     .hero_section h2{
         font-size: 1.5rem;
         max-width: 100%;
         line-height: 1.5;   
-        margin-bottom: 1rem;
+        margin-top: 3rem;
     }
 
     .hero_section h3{
@@ -1971,14 +2024,26 @@ img {
         font-family: "Roboto condensed", sans-serif;
         line-height: 1.5;
         margin-block: .5rem;
+        margin-top: 1rem;
     }
 
     .hero_buttons{
         justify-content: left;
         gap: 1rem;
         margin-top: 2rem;
-        font-size: medium;
+        font-size: small;
         flex-wrap: wrap;
+        margin-top: 5rem;
+    }
+
+    /* About */
+    #about{
+        margin-top: 8rem;
+    }
+
+    #about h2{
+        font-size: 1rem;
+        margin-top: -3rem;
     }
 
     .about_icons img{
@@ -1992,8 +2057,172 @@ img {
         background: var(--eye-ball);
     }
 
-    /* contact section */
+    /* category */
+    #categories h2{
+        font-size: 1rem;
+    }
+
+    .categories_container {
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+  }
+
+    .tab-list{
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        font-size: small;
+    }
+
+    .items{
+        font-size: small;
+    }
+
+    .items .item-image img{
+        width: 150px;
+        height: 50px;
+        object-fit: cover;
+    }
+
+    .items h4{
+        font-size: small;
+    }
+
+    .item-total{
+        font-size: small;
+    }
+
+    .qty-btn{
+        font-size: small;
+        background: var(--lead);
+        color: var(--pure-white);
+        width: 1.2rem;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        text-align: center;
+        height: 1.2rem;
+    }
+
+     #recipes-info-content img{
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+    /* review */
+
+    #testimonials h2{
+        font-size: 1rem;
+    }
+
+    .wrapper{
+        padding: 0 3rem;
+        margin: 2rem auto;
+    }
+
+    .review-container{
+        width: 300px;
+        max-width: 100%;
+        flex: 1;
+        height: auto;
+        position: relative;
+    }
+
+    /* contact*/
+    #contacts h2{
+        font-size: 1rem;
+    }
+
     .contact_container{
+        width: 70%;
+        padding: 2rem 1rem;
+    }
+
+    .contact_container form{
+        padding: 0 1rem;
+    }
+
+    .contact_container .contact_info{
+        font-size: .9rem;
+        padding: 0 1rem;
+    }
+
+    /* FOOTER STYLING */
+    .cite{
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+
+     .footer_container{
+        padding: 0 1rem;
+    }
+
+    .footer_hero{
+        margin-bottom: 5rem;
+    }
+
+    .hero_buttons{
+        margin-top: 10rem;
+        font-size: medium;
+        justify-content: center;
+    }
+   
+}
+
+@media screen and (max-width: 390px){
+     /* SECTION STYLING */
+    .hero_section{
+        margin: 0 1rem 3rem 1rem;
+        text-align: left;
+    }
+
+    .hero_section h3{
+        max-width: 90%;
+        font-size: .6rem;
+        font-family: "Roboto condensed", sans-serif;
+        line-height: 1.5;
+        margin-block: .5rem;
+    }
+
+    .hero_section h2{
+        font-size: 1.2rem;
+        max-width: 100%;
+        line-height: 1.5;   
+        margin-bottom: 1rem;
+    }
+
+    .hero_section h1{
+        font-size: 8vw;
+        max-width: 100%;
+    }
+
+    .hero_buttons{
+        justify-content: left;
+        gap: 1rem;
+        margin-top: 2rem;
+        font-size: medium;
+        flex-wrap: wrap;
+    }
+
+    /* category */
+.categories_container {
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+  }
+
+
+
+    /* contact */
+     .contact_container{
         width: 90%;
         padding: 2rem 1rem;
     }
@@ -2007,17 +2236,18 @@ img {
         padding: 0 1rem;
     }
 
+     /* FOOTER STYLING */
 
-    /* FOOTER STYLING */
-    .cite{
+     .cite{
         flex-direction: column;
         gap: 2rem;
-        padding: 0 1rem;
+        padding: 0 .2rem;
     }
 
-    
+    .footer_wrapper{
+        padding: 0 .2rem;
+    }
 }
-
 
 @media screen and (max-width: 375px){
     .home_pg{
@@ -2043,10 +2273,11 @@ img {
         padding: .3rem;
     }
 
-    span.cart_value{
+
+    .cart_icon .cart_value{
         position: relative;
-        top: -10px;
-        right: -10px;
+        top: -40px;
+        right: -20px;
         background: var(--primary-color);
         color: var(--pure-white);
         font-size: .85rem;
@@ -2083,6 +2314,7 @@ img {
         box-shadow: var(--hint-yellow) 3px 3px 3px,
         var(--hint-yellow) 3px 3px 3px inset;
         transition: all .3s ease-in-out;
+        gap: 2.5rem;
     }
 
     .mobile_menu_active{
@@ -2195,13 +2427,30 @@ img {
         margin-top: -5rem;
     }
 
+    /* category */
+    .categories_container {
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+  }
+
+   #recipes-info-content img{
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
     /* Testimonial Section */
-    #testimonial{
-        margin: 5rem 0;
+
+    #testimonials h2{
+        font-size: 1rem;
     }
 
     .wrapper{
-        padding: o 3rem;
+        padding: 0 3rem;
         margin: 2rem auto;
     }
 
@@ -2229,13 +2478,66 @@ img {
     }
 
     /* FOOTER STYLING */
-    .footer_container{
+
+     .cite{
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0 .2rem;
+    }
+
+    .footer_wrapper{
+        padding: 0 .2rem;
+    }
+}
+
+@media screen and (max-width: 360px){
+    .cite{
+        flex-direction: column;
+        gap: 2rem;
+        padding: 0 .2rem;
+    }
+
+    .footer_wrapper{
+        padding: 0 .2rem;
+    }
+
+     .footer_container{
         padding: 0 1rem;
     }
 
     .footer_hero{
         margin-bottom: 5rem;
     }
+
+    .hero_buttons{
+        margin-top: 10rem;
+        font-size: medium;
+        justify-content: center;
+    }
+
+    #categories h2{
+        font-size: 1rem;
+    }
+
+    form.foodForm{
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+.categories_container {
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+  }
+
+   #recipes-info-content img{
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
 }
 
 @media screen and (max-width: 320px){
@@ -2288,7 +2590,7 @@ img {
         top: 20%;
         left: -100%;
         transform: translateX(-50%);
-        width: 20rem;
+        width: 15rem;
         padding: 2rem;
         background: var(--hint-yellow);
         border: .1rem solid var(--hint-yellow);
@@ -2296,6 +2598,7 @@ img {
         box-shadow: var(--hint-yellow) 3px 3px 3px,
         var(--hint-yellow) 3px 3px 3px inset;
         transition: all .3s ease-in-out;
+        gap: 2rem;
     }
 
     .mobile_menu_active{
@@ -2343,30 +2646,6 @@ img {
     }
 
     /* mobile menu */
-    .mobile_menu{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 1rem;
-        position: absolute;
-        top: 20%;
-        left: -100%;
-        transform: translateX(-50%);
-        width: 15rem;
-        padding: 2rem;
-        background: var(--hint-yellow);
-        border: .1rem solid var(--hint-yellow);
-        border-radius: 2rem;
-        box-shadow: var(--hint-yellow) 3px 3px 3px,
-        var(--hint-yellow) 3px 3px 3px inset;
-        transition: all .3s ease-in-out;
-    }
-
-    .mobile_menu_active{
-        left: 50%;
-        transform: translateX(-50%);
-    }
 
     .mobile_menu .mob_links{
         font-size: small;
@@ -2440,15 +2719,27 @@ img {
         font-size: 1rem;
     }
 
-    .categories_container{
-        width: 90%;
-        padding: 0 1rem;
-    }
-
     form.foodForm{
         flex-direction: column;
         gap: 1rem;
     }
+
+.categories_container {
+        width: 100%;
+        height: auto;
+        padding: 0 2rem;
+        margin: 4rem auto;
+        gap: 2rem;
+  }
+
+
+  #recipes-info-content img{
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
 
     /* Testimonial Section */
     #testimonial{
@@ -2495,5 +2786,4 @@ img {
         font-size: medium;
         justify-content: center;
     }
-
 }

@@ -2491,6 +2491,18 @@ img {
 }
 
 @media screen and (max-width: 360px){
+    body{
+        overflow-x: hidden;
+    }
+    .home_pg{
+        height: 130vh;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 100%;
+        padding: 0;
+    }
+    
     .cite{
         flex-direction: column;
         gap: 2rem;
